@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitolyn - Revolutionary Mitochondrial Support Supplement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6A35EE;
+            --primary-light: #7C4DFF;
+            --secondary: #00E5FF;
+            --dark: #1A1A2E;
+            --light: #FFFFFF;
+            --gray: #F5F5F7;
+            --text: #33334D;
+            --text-light: #666680;
+            --success: #00C853;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--light);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--light);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-left: 30px;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-text {
+            flex: 1;
+            padding-right: 40px;
+        }
+        
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 20px 40px rgba(106, 53, 238, 0.2);
+        }
+        
+        h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+        
+        .highlight {
+            color: var(--primary);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(106, 53, 238, 0.3);
+        }
+        
+        .btn-large {
+            padding: 18px 36px;
+            font-size: 18px;
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            padding: 100px 0;
+            background-color: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background-color: var(--gray);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--primary-light);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 30px;
+        }
+        
+        .benefit-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            padding: 100px 0;
+            background-color: var(--gray);
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            position: relative;
+        }
+        
+        .process-step {
+            text-align: center;
+            width: 30%;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        
+        /* Ingredients */
+        .ingredients {
+            padding: 100px 0;
+            background-color: var(--light);
+        }
+        
+        .ingredient-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .ingredient-card {
+            display: flex;
+            background-color: var(--gray);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .ingredient-image {
+            width: 40%;
+            background-color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+        }
+        
+        .ingredient-content {
+            padding: 25px;
+            width: 60%;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 0;
+            background-color: var(--gray);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial-card {
+            background-color: var(--light);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-light);
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+        
+        /* Pricing */
+        .pricing {
+            padding: 100px 0;
+            background-color: var(--light);
+        }
+        
+        .pricing-options {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pricing-card {
+            background-color: var(--gray);
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            transition: transform 0.3s;
+        }
+        
+        .pricing-card.popular {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .pricing-card.popular .btn {
+            background-color: white;
+            color: var(--primary);
+        }
+        
+        .pricing-card.popular .price {
+            color: white;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--secondary);
+            color: var(--dark);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 20px 0;
+            color: var(--primary);
+        }
+        
+        .price-duration {
+            font-size: 16px;
+            color: var(--text-light);
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 30px 0;
+        }
+        
+        .pricing-features li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .pricing-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--success);
+        }
+        
+        /* FAQ */
+        .faq {
+            padding: 100px 0;
+            background-color: var(--gray);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            background-color: var(--light);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .faq-answer {
+            padding: 0 20px 20px;
+            color: var(--text-light);
+            display: none;
+        }
+        
+        .faq-question.active + .faq-answer {
+            display: block;
+        }
+        
+        /* CTA Section */
+        .cta {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+        }
+        
+        .cta .btn {
+            background-color: white;
+            color: var(--primary);
+        }
+        
+        /* Footer */
+        footer {
+            padding: 50px 0;
+            background-color: var(--dark);
+            color: white;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .footer-column {
+            width: 30%;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 50px;
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .benefits-grid,
+            .testimonial-grid,
+            .pricing-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .hero-content {
+                flex-direction: column;
+            }
+            
+            .hero-text {
+                padding-right: 0;
+                margin-bottom: 40px;
+                text-align: center;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .process-step {
+                width: 100%;
+                margin-bottom: 40px;
+            }
+            
+            .ingredient-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+            }
+            
+            .footer-column {
+                width: 100%;
+                margin-bottom: 40px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--light);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .nav-menu li {
+                margin: 10px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .benefits-grid,
+            .testimonial-grid,
+            .pricing-options {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 36px;
+            }
+            
+            h2 {
+                font-size: 30px;
+            }
+        }
+        
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Mitolyn</div>
+            <button class="mobile-menu-btn">☰</button>
+            <ul class="nav-menu">
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#ingredients">Ingredients</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#testimonials">Results</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Revolutionize Your <span class="highlight">Metabolic Health</span> with Mitochondrial Support</h1>
+                <p class="hero-subtitle">The first stimulant-free supplement that targets mitochondrial function for sustainable weight loss, increased energy, and improved metabolic health.</p>
+                <a href="https://60f39hyjuctaeurgoiwi6a3o1j.hop.clickbank.net" class="btn btn-large">Get Started Now</a>
+            </div>
+            <div class="hero-image">
+                <div style="background-color: #6A35EE; height: 300px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px;">Mitolyn Product Image</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-title">
+                <h2>Experience Transformative Benefits</h2>
+                <p class="section-subtitle">Based on clinical studies and over 31,247 verified user reports in 2025</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">⚡</div>
+                    <h3 class="benefit-title">Sustained Energy</h3>
+                    <p>93% of users report increased energy levels without jitters or crashes associated with caffeine-based supplements.</p>
+                </div>
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">🔥</div>
+                    <h3 class="benefit-title">Targeted Fat Loss</h3>
+                    <p>76% of users experienced reduced belly fat, with 63% reporting waistline reductions of 2+ inches.</p>
+                </div>
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">🍽️</div>
+                    <h3 class="benefit-title">Appetite Control</h3>
+                    <p>81% of users reported better appetite regulation and reduced cravings throughout the day.</p>
+                </div>
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">😴</div>
+                    <h3 class="benefit-title">Better Sleep</h3>
+                    <p>71% of users experienced improved sleep quality and more restful nights after starting Mitolyn.</p>
+                </div>
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">🧠</div>
+                    <h3 class="benefit-title">Mental Clarity</h3>
+                    <p>67% of users reported enhanced cognitive function, including improved focus and mental clarity.</p>
+                </div>
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">❤️</div>
+                    <h3 class="benefit-title">Metabolic Health</h3>
+                    <p>Users experienced improved blood sugar regulation and reduced inflammation markers like CRP and TNF-alpha.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How Mitolyn Works</h2>
+                <p class="section-subtitle">Targeting the root cause of weight gain and low energy - mitochondrial decline</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step animate">
+                    <div class="step-number">1</div>
+                    <h3>Enhance Mitochondrial Output</h3>
+                    <p>Mitolyn's patented Maqui Berry extract boosts mitochondrial energy production by up to 37%.</p>
+                </div>
+                <div class="process-step animate">
+                    <div class="step-number">2</div>
+                    <h3>Facilitate Fat Transport</h3>
+                    <p>L-Carnitine helps transport fatty acids into mitochondria to be burned for energy.</p>
+                </div>
+                <div class="process-step animate">
+                    <div class="step-number">3</div>
+                    <h3>Promote Mitochondrial Biogenesis</h3>
+                    <p>Activates PGC-1α to create new mitochondria, reversing age-related decline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section class="ingredients" id="ingredients">
+        <div class="container">
+            <div class="section-title">
+                <h2>Powered by Science-Backed Ingredients</h2>
+                <p class="section-subtitle">A unique blend of potent compounds that work synergistically to optimize mitochondrial function</p>
+            </div>
+            <div class="ingredient-cards">
+                <div class="ingredient-card animate">
+                    <div class="ingredient-image">M</div>
+                    <div class="ingredient-content">
+                        <h3>Maqui Berry Anthocyanins</h3>
+                        <p>Rich in delphinidins that improve mitochondrial efficiency and reduce oxidative damage. This is the key "Purple Peel" compound that sets Mitolyn apart.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card animate">
+                    <div class="ingredient-image">C</div>
+                    <div class="ingredient-content">
+                        <h3>Coenzyme Q10 (Ubiquinol)</h3>
+                        <p>Supports cellular energy production and acts as a powerful antioxidant to protect mitochondria from free radical damage.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card animate">
+                    <div class="ingredient-image">L</div>
+                    <div class="ingredient-content">
+                        <h3>L-Carnitine</h3>
+                        <p>Essential for transporting fatty acids into the mitochondria where they can be converted into energy instead of being stored as fat.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card animate">
+                    <div class="ingredient-image">P</div>
+                    <div class="ingredient-content">
+                        <h3>Polyphenol Blend</h3>
+                        <p>Carefully selected compounds that combat inflammation and support overall metabolic health for sustainable results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Real People, Real Results</h2>
+                <p class="section-subtitle">Hear from thousands of satisfied customers who have transformed their health with Mitolyn</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card animate">
+                    <p class="testimonial-text">"I've tried every supplement out there, but Mitolyn is different. I've lost 18 pounds in 2 months without changing my diet drastically, and my energy levels are through the roof!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <strong>Sarah J.</strong>
+                            <p>Lost 18 pounds</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate">
+                    <p class="testimonial-text">"As someone who's sensitive to stimulants, I finally found a product that gives me energy without jitters or crashes. My mental focus has improved dramatically too."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Michael T.</strong>
+                            <p>Better mental focus</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate">
+                    <p class="testimonial-text">"I was skeptical at first, but after 3 months on Mitolyn, my blood sugar levels have normalized, and I've dropped 2 pants sizes. This is the first thing that's worked for me."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div>
+                            <strong>Robert K.</strong>
+                            <p>Improved metabolic health</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Choose Your Plan</h2>
+                <p class="section-subtitle">Select the option that works best for your health journey</p>
+            </div>
+            <div class="pricing-options">
+                <div class="pricing-card animate">
+                    <h3>1-Month Supply</h3>
+                    <div class="price">$69</div>
+                    <p class="price-duration">One time purchase</p>
+                    <ul class="pricing-features">
+                        <li>30-day supply</li>
+                        <li>Free shipping</li>
+                        <li>90-day money-back guarantee</li>
+                    </ul>
+                    <a href="https://60f39hyjuctaeurgoiwi6a3o1j.hop.clickbank.net" class="btn">Get Started</a>
+                </div>
+                <div class="pricing-card popular animate">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>3-Month Supply</h3>
+                    <div class="price">$177</div>
+                    <p class="price-duration">$59 per bottle</p>
+                    <ul class="pricing-features">
+                        <li>90-day supply (3 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>90-day money-back guarantee</li>
+                        <li>+ Free digital guide</li>
+                    </ul>
+                    <a href="https://60f39hyjuctaeurgoiwi6a3o1j.hop.clickbank.net" class="btn">Get Started</a>
+                </div>
+                <div class="pricing-card animate">
+                    <h3>6-Month Supply</h3>
+                    <div class="price">$294</div>
+                    <p class="price-duration">$49 per bottle</p>
+                    <ul class="pricing-features">
+                        <li>180-day supply (6 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>90-day money-back guarantee</li>
+                        <li>+ Free digital guide</li>
+                        <li>+ Free metabolic health ebook</li>
+                    </ul>
+                    <a href="https://60f39hyjuctaeurgoiwi6a3o1j.hop.clickbank.net" class="btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about Mitolyn</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">How quickly will I see results with Mitolyn?</div>
+                    <div class="faq-answer">
+                        <p>Most users report noticing increased energy levels within the first week. Significant weight loss results typically become apparent after 2-3 weeks of consistent use as mitochondrial function improves. For optimal results, we recommend using Mitolyn for at least 90 days.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Is Mitolyn safe to use?</div>
+                    <div class="faq-answer">
+                        <p>Yes, Mitolyn is made with natural ingredients and is free from stimulants, artificial additives, and common allergens. However, if you have a pre-existing medical condition or are taking medication, we recommend consulting with your healthcare provider before starting any new supplement.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How does Mitolyn differ from other weight loss supplements?</div>
+                    <div class="faq-answer">
+                        <p>Unlike most weight loss supplements that rely on stimulants to temporarily boost metabolism, Mitolyn addresses the root cause of weight gain and low energy - mitochondrial dysfunction. By improving the function of your cellular powerhouses, Mitolyn provides sustainable results without jitters, crashes, or other side effects associated with stimulant-based products.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I take Mitolyn with other supplements or medications?</div>
+                    <div class="faq-answer">
+                        <p>Mitolyn is generally safe to take with other supplements due to its stimulant-free formula. However, if you are taking prescription medications, especially for diabetes or metabolic conditions, we recommend consulting with your doctor as Mitolyn may enhance the effects of these medications.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What is your return policy?</div>
+                    <div class="faq-answer">
+                        <p>We stand behind Mitolyn with a 90-day money-back guarantee. If you're not completely satisfied with your results, simply contact our customer support team for a full refund, no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Metabolic Health?</h2>
+            <p>Join over 31,247 satisfied customers who have experienced the life-changing benefits of Mitolyn. Start your journey to sustainable weight loss and renewed energy today.</p>
+            <a href="https://60f39hyjuctaeurgoiwi6a3o1j.hop.clickbank.net" class="btn btn-large">Get Mitolyn Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Mitolyn</h3>
+                    <p>The first stimulant-free mitochondrial support supplement for sustainable weight loss and increased energy.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#ingredients">Ingredients</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li>Email: support@mitolyn.com</li>
+                        <li>Phone: 1-800-MITOLYN</li>
+                        <li>Hours: Mon-Fri, 9AM-5PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Mitolyn. All rights reserved. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+        
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                document.querySelectorAll('.faq-question').forEach(q => {
+                    if (q !== question) {
+                        q.classList.remove('active');
+                    }
+                });
+                question.classList.toggle('active');
+            });
+        });
+        
+        // Animation on scroll
+        function checkScroll() {
+            document.querySelectorAll('.animate').forEach(element => {
+                const position = element.getBoundingClientRect();
+                if (position.top < window.innerHeight - 100) {
+                    element.style.opacity = 1;
+                }
+            });
+        }
+        
+        // Set initial state for animations
+        document.querySelectorAll('.animate').forEach(element => {
+            element.style.opacity = 0;
+            element.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+        });
+        
+        window.addEventListener('scroll', checkScroll);
+        window.addEventListener('load', checkScroll);
+        
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.nav-menu').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
